@@ -1,0 +1,54 @@
+/* 家庭咖啡指南 — 轻量样式（作业核心为 HTML，CSS 仅用于提升可读性） */
+:root{
+  --bg:#f6f1ea; --paper:#fffdf9; --ink:#2e2018; --muted:#6b5948;
+  --accent:#7a4a24; --accent-2:#a86c3d; --line:#e3d7c6; --code:#f1e9dd;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--ink);
+  font-family:system-ui,-apple-system,"Segoe UI","PingFang SC","Microsoft YaHei",sans-serif;
+  line-height:1.75}
+.wrap{max-width:980px;margin:0 auto;padding:0 20px}
+header.site{background:linear-gradient(135deg,#4a2c18,#7a4a24);color:#fff;padding:34px 0 26px}
+header.site .brand{font-size:1.1rem;letter-spacing:.06em;opacity:.85;margin:0}
+header.site h1{margin:6px 0 4px;font-size:2.1rem;line-height:1.2}
+header.site p.tag{margin:0;opacity:.9}
+header.site h1{color:#fff}
+nav.site{background:#3a2213}
+nav.site ul{display:flex;flex-wrap:wrap;gap:0;list-style:none;margin:0;padding:0}
+nav.site a{display:block;color:#f4e6d4;text-decoration:none;padding:12px 18px;font-size:.95rem}
+nav.site a:hover,nav.site a[aria-current="page"]{background:#5c3620;color:#fff}
+main{padding:30px 0 50px}
+.card{background:var(--paper);border:1px solid var(--line);border-radius:14px;
+  padding:26px 30px;margin:0 0 24px;box-shadow:0 4px 18px rgba(70,40,15,.05)}
+h1{font-size:2rem;line-height:1.25;margin:0 0 14px;color:#4a2c18}
+h2{font-size:1.45rem;margin:34px 0 12px;padding-bottom:8px;border-bottom:2px solid var(--line);color:#5c3620}
+h3{font-size:1.12rem;margin:22px 0 8px;color:#6b3f1e}
+p{margin:.7em 0}
+a{color:var(--accent)}
+img{max-width:100%;height:auto;display:block;border-radius:10px}
+figure{margin:22px 0;text-align:center}
+figure img{margin:0 auto;border:1px solid var(--line)}
+figcaption{font-size:.9rem;color:var(--muted);margin-top:8px}
+blockquote{margin:20px 0;padding:14px 22px;background:#f3eadc;
+  border-left:5px solid var(--accent-2);border-radius:0 10px 10px 0}
+blockquote footer{font-size:.88rem;color:var(--muted);margin-top:8px}
+.toc{background:#f0e6d6;border:1px dashed var(--accent-2);border-radius:10px;padding:14px 22px}
+.toc ol{margin:8px 0 0}
+.side{background:#fbf5ec;border:1px solid var(--line);border-left:5px solid var(--accent-2);
+  border-radius:10px;padding:16px 20px;margin:20px 0}
+table{border-collapse:collapse;width:100%;margin:18px 0;font-size:.95rem}
+caption{caption-side:top;text-align:left;font-weight:700;padding-bottom:8px;color:#5c3620}
+th,td{border:1px solid var(--line);padding:10px 12px;text-align:left;vertical-align:top}
+thead th{background:#efe2cf;color:#4a2c18}
+tbody tr:nth-child(even){background:#faf5ee}
+tfoot td{background:#f0e6d6;font-weight:600}
+code{background:var(--code);padding:2px 6px;border-radius:5px;font-size:.9em}
+.media-grid{display:grid;gap:22px;grid-template-columns:1fr}
+iframe{width:100%;min-height:320px;border:1px solid var(--line);border-radius:10px;background:#fff}
+pre{background:#2e2018;color:#f5e9d8;padding:14px;border-radius:10px;overflow:auto;font-size:.85rem}
+footer.site{background:#3a2213;color:#e9d9c5;padding:22px 0;font-size:.9rem;text-align:center}
+.vcard,.hrecipe{border:1px solid var(--line);border-radius:12px;padding:18px 22px;background:#fbf6ef}
+.badge{display:inline-block;background:#e7d5bd;color:#5c3620;border-radius:20px;padding:2px 12px;font-size:.8rem;margin-left:8px}
+@media(min-width:760px){.media-grid{grid-template-columns:1fr 1fr}}
+@media print{header.site,nav.site,footer.site{background:#333;color:#fff}main{padding:0}.card{box-shadow:none;border:none;padding:0}html{scroll-behavior:auto}}
