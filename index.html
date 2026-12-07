@@ -1,0 +1,148 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Комнатные растения — Главная</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header class="site">
+  <div class="wrap">
+    <p class="brand">☕ Моё руководство по увлечению · Страница 1</p>
+    <h1>Руководство по комнатным растениям</h1>
+    <p class="tag">От маленького горшка до зелёного уголка — практическое пособие для новичков</p>
+  </div>
+</header>
+
+<nav class="site" aria-label="Главная навигация">
+  <div class="wrap">
+    <ul>
+      <li><a href="index.html" aria-current="page">Главная</a></li>
+      <li><a href="materials.html">Материалы и уход</a></li>
+      <li><a href="about.html">Об авторе</a></li>
+      <li><a href="notes.html">Учебные заметки</a></li>
+      <li><a href="mailto:hello@homeplants.example">Связаться</a></li>
+    </ul>
+  </div>
+</nav>
+
+<main class="wrap">
+  <article class="card">
+    <h2 id="intro">1. Что это за сайт</h2>
+    <p>Привет, добро пожаловать в <strong>«Руководство по комнатным растениям»</strong>! Это тематический сайт о том, <em>как вырастить здоровые растения дома</em>. Я выбрал эту тему, потому что растения оживляют интерьер, очищают воздух и учат терпению: достаточно <strong>12 м<sup>2</sup></strong> свободного места, чтобы создать свой маленький зелёный уголок.</p>
+    <p>Главное, что нужно растению, — это свет, земля и <strong>H<sub>2</sub>O</strong> (вода). Кажется, что всё просто, но именно полив чаще всего становится причиной ошибок: избыток воды губителен для корней так же, как и засуха.</p>
+
+    <blockquote>
+      <p>«Растения не требуют много внимания — они требуют правильного внимания».</p>
+      <footer>—— Перефразированное наблюдение из <cite> материала «Houseplant Care Basics», Royal Horticultural Society</cite></footer>
+    </blockquote>
+
+    <p>Небольшой пример ruby-аннотации: <ruby>植物<rt>zhí wù</rt></ruby> (китайское слово «растение»). Элемент <code>ruby</code> вместе с <code>rt</code> служит для аннотации чтения над иероглифами — часто встречается в учебниках; браузер показывает аннотацию над или рядом с текстом.</p>
+
+    <nav class="toc" aria-label="Оглавление страницы">
+      <strong>Оглавление:</strong>
+      <ol>
+        <li><a href="#intro">Что это за сайт</a></li>
+        <li><a href="#plants">Популярные растения</a></li>
+        <li><a href="#gallery">Галерея изображений</a></li>
+        <li><a href="#formats">Форматы изображений</a></li>
+        <li><a href="#steps">Три шага к первому растению</a></li>
+        <li><a href="#glossary">Словарь терминов (список определений)</a></li>
+      </ol>
+    </nav>
+  </article>
+
+  <article class="card">
+    <h2 id="plants">2. Популярные комнатные растения</h2>
+    <p>Для начала лучше выбрать неприхотливые виды, которые прощают начинающим небольшие ошибки:</p>
+    <ul>
+      <li><strong>Монстера</strong> — крупные резные листья, любит рассеянный свет.</li>
+      <li><strong>Суккуленты</strong> — накапливают воду в листьях, требуют редкого полива.</li>
+      <li><strong>Сциндапсус</strong> — быстро растёт, подходит для подвесных кашпо.</li>
+      <li><strong>Кактусы</strong> — самые выносливые питомцы подоконника.</li>
+    </ul>
+    <p>Каждое из этих растений по-своему красиво, а уход за ними нетрудно освоить за пару недель.</p>
+  </article>
+
+  <section class="card" id="gallery">
+    <h2>3. Галерея изображений</h2>
+    <p>Все изображения созданы сценарием проекта и показывают популярные комнатные растения.</p>
+
+    <figure>
+      <img src="assets/images/monstera.jpg" alt="Фото: монстера и другие комнатные растения на подоконнике" width="1200" height="813">
+      <figcaption>Рис. 1: Монстера — эффектное растение с большими листьями.</figcaption>
+    </figure>
+
+    <figure>
+      <img src="assets/images/succulent.jpg" alt="Фото: розетки суккулентов крупным планом" width="1200" height="800">
+      <figcaption>Рис. 2: Суккуленты в розетках, красиво смотрятся на подоконнике.</figcaption>
+    </figure>
+
+    <figure>
+      <img src="assets/images/pothos.jpg" alt="Фото: зелёные вьющиеся лозы на решётке" width="1200" height="1812" loading="lazy">
+      <figcaption>Рис. 3: Сциндапсус, изображение ниже первого экрана — lazy-загрузка.</figcaption>
+    </figure>
+
+    <figure>
+      <img src="assets/images/cactus.jpg" alt="Фото: кактусы в жёлтых горшках на подоконнике" width="1200" height="800" loading="lazy">
+      <figcaption>Рис. 4: Кактус, ниже первого экрана — lazy-загрузка.</figcaption>
+    </figure>
+
+    <aside class="side">
+      <strong>Совет:</strong> Указание <code>alt</code> и <code>width</code>/<code>height</code> для каждого изображения улучшает доступность и помогает браузеру заранее отвести место под картинку.
+    </aside>
+  </section>
+
+  <section class="card" id="formats">
+    <h2>4. Почему выбраны именно эти форматы</h2>
+    <p>В проекте намеренно использованы три формата для сравнения:</p>
+    <dl>
+      <dt>JPEG (<code>.jpg</code>)</dt>
+      <dd>Сжатие с потерями, подходит для «фотографичных» изображений растений: небольшой размер файла.</dd>
+      <dt>PNG (<code>.png</code>)</dt>
+      <dd>Сжатие без потерь; идеален для графика <strong>care-chart.png</strong> с текстом и линиями — остаётся чётким при увеличении.</dd>
+      <dt>WebP (<code>.webp</code>)</dt>
+      <dd>Современный формат, при том же качестве занимает меньше места, чем JPEG. Сравните <a href="assets/images/monstera.webp">версию WebP</a> и <a href="assets/images/monstera.jpg">версию JPEG</a>.</dd>
+    </dl>
+    <figure>
+      <img src="assets/images/care-chart.png" alt="Столбчатая диаграмма частоты полива разных комнатных растений" width="1200" height="700" loading="lazy">
+      <figcaption>Рис. 5: Частота полива (график PNG без потерь).</figcaption>
+    </figure>
+  </section>
+
+  <article class="card">
+    <h2 id="steps">5. Три шага к первому растению</h2>
+    <p>Ниже — <strong>упорядоченный список</strong> последовательных действий:</p>
+    <ol>
+      <li>Выберите неприхотливое растение и горшок с дренажными отверстиями.</li>
+      <li>Заполните горшок рыхлым грунтом и сделайте небольшое углубление для корней.</li>
+      <li>Полейте водой комнатной температуры и поставьте на рассеянный свет.</li>
+    </ol>
+    <p>Подробности — на странице <a href="materials.html">«Материалы и уход»</a>.</p>
+  </article>
+
+  <section class="card" id="glossary">
+    <h2>6. Словарь терминов (список определений)</h2>
+    <p>Используем <code>dl</code> / <code>dt</code> / <code>dd</code> — <strong>список определений</strong>:</p>
+    <dl>
+      <dt>Дренаж</dt>
+      <dd>Слой керамзита или отверстия в горшке, отводящие лишнюю воду и защищающие корни от гниения.</dd>
+      <dt>Рассеянный свет</dt>
+      <dd>Свет, отражённый от стен или рассеянный шторой; безопасен для большинства комнатных растений.</dd>
+      <dt>Пересадка</dt>
+      <dd>Перемещение растения в горшок большего размера со свежим грунтом по мере роста.</dd>
+    </dl>
+  </section>
+</main>
+
+<footer class="site">
+  <div class="wrap">
+    <p>Руководство по комнатным растениям · Итоговая работа по HTML · <a href="mailto:hello@homeplants.example" style="color:#f0c48a">hello@homeplants.example</a></p>
+    <p>Изображения и медиаматериалы созданы в рамках проекта и могут свободно использоваться в учебных целях.</p>
+  </div>
+</footer>
+
+</body>
+</html>
