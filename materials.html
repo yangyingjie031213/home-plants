@@ -1,0 +1,149 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Материалы и уход — Руководство по комнатным растениям</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header class="site">
+  <div class="wrap">
+    <p class="brand">☕ Моё руководство по увлечению · Страница 2</p>
+    <h1>Материалы и уход за растениями</h1>
+    <p class="tag">Сравнение видов, медиадемонстрации и интерактивный фрейм</p>
+  </div>
+</header>
+
+<nav class="site" aria-label="Главная навигация">
+  <div class="wrap">
+    <ul>
+      <li><a href="index.html">Главная</a></li>
+      <li><a href="materials.html" aria-current="page">Материалы и уход</a></li>
+      <li><a href="about.html">Об авторе</a></li>
+      <li><a href="notes.html">Учебные заметки</a></li>
+      <li><a href="mailto:hello@homeplants.example">Связаться</a></li>
+    </ul>
+  </div>
+</nav>
+
+<main class="wrap">
+  <article class="card">
+    <h2>1. Сравнительная таблица растений</h2>
+    <p>Таблица сравнивает четыре растения по условиям содержания. Используются <code>caption</code>, <code>thead</code>, <code>tbody</code>, <code>tfoot</code> и объединение ячеек через <code>rowspan</code>. Таблица служит только для данных, не для вёрстки.</p>
+
+    <table>
+      <caption>Таблица 1: Условия содержания четырёх комнатных растений</caption>
+      <thead>
+        <tr>
+          <th scope="col">Растение</th>
+          <th scope="col">Освещение</th>
+          <th scope="col">Полив</th>
+          <th scope="col">Особенности</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr>
+          <th scope="row">Монстера</th>
+          <td rowspan="2">Рассеянный свет</td>
+          <td>1 раз в 7–10 дней</td>
+          <td>Крупные листья, любит влажность</td>
+        </tr>
+        <tr>
+          <th scope="row">Сциндапсус</th>
+          <td>1 раз в неделю</td>
+          <td>Быстро растёт, неприхотлив</td>
+        </tr>
+        <tr>
+          <th scope="row">Суккуленты</th>
+          <td>Яркий свет</td>
+          <td>1 раз в 2 недели</td>
+          <td>Запасают воду в листьях</td>
+        </tr>
+        <tr>
+          <th scope="row">Кактус</th>
+          <td>Яркий свет</td>
+          <td>1 раз в 2–3 недели</td>
+          <td>Выносит сухой воздух</td>
+        </tr>
+      </tbody>
+      <tfoot>
+        <tr>
+          <td colspan="4">Примечание: частота полива указана для комнатной температуры и зависит от сезона и влажности воздуха.</td>
+        </tr>
+      </tfoot>
+    </table>
+
+    <aside class="side">
+      <strong>Зачем rowspan?</strong> У монстеры и сциндапсуса одинаковое освещение, поэтому ячейка <code>rowspan="2"</code> объединяет две строки и убирает повтор.
+    </aside>
+  </article>
+
+  <section class="card">
+    <h2>2. Локальный аудиофайл: таймер полива</h2>
+    <p>Созданный сценарием 20-секундный «таймер ухода»: сигнал каждые 2 секунды и финальный аккорд. Ниже — текстовое описание и расшифровка.</p>
+    <audio controls preload="metadata">
+      <source src="assets/audio/timer.mp3" type="audio/mpeg">
+      <source src="assets/audio/timer.wav" type="audio/wav">
+      Ваш браузер не поддерживает элемент audio. <a href="assets/audio/timer.mp3">Скачайте аудиофайл</a>.
+    </audio>
+    <p><strong>Расшифровка:</strong> 00:00–00:18 — сигнал каждые две секунды, обозначающий этапы осмотра растения; 00:18–00:20 — трёхзвучие, означающее завершение.</p>
+  </section>
+
+  <section class="card">
+    <h2>3. Локальное видео: обзор Plants</h2>
+    <p>16-секундное видео из изображений сайта: монстера, суккуленты, сциндапсус и кактус. Доступны MP4 и WebM.</p>
+    <video controls width="100%" poster="assets/images/pothos.jpg">
+      <source src="assets/video/plants.mp4" type="video/mp4">
+      <source src="assets/video/plants.webm" type="video/webm">
+      Ваш браузер не поддерживает элемент video. <a href="assets/video/plants.mp4">Скачайте видеофайл</a>.
+    </video>
+    <p><strong>Описание:</strong> 0–4 с — монстера, 4–8 с — суккуленты, 8–12 с — сциндапсус, 12–16 с — кактус. Без диалогов, только изображения.</p>
+  </section>
+
+  <section class="card">
+    <h2>4. Встроенное видео YouTube</h2>
+    <p>Помимо локального видео, ниже встроено видео об уходе за комнатными растениями через <code>iframe</code>. Если воспроизведение недоступно, откройте ролик по обычной ссылке.</p>
+    <div class="media-grid">
+      <iframe
+        src="https://www.youtube-nocookie.com/embed/W1vzBCAU2rA"
+        title="Видео YouTube: уход за комнатными растениями и полив"
+        allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
+        allowfullscreen>
+      </iframe>
+      <div>
+        <p><strong>Тема ролика:</strong> уход за растениями и основы полива.</p>
+        <p>Ролик с публичного канала используется только в учебных целях.</p>
+        <p><a href="https://www.youtube.com/watch?v=W1vzBCAU2rA" target="_blank" rel="noopener">Открыть ролик на YouTube ↗</a></p>
+      </div>
+    </div>
+  </section>
+
+  <section class="card">
+    <h2>5. Локальный фрейм (iframe)</h2>
+    <p>Нижестоящий <code>iframe</code> загружает локальную страницу <code>frame/care.html</code>. Кликните по ссылке внутри фрейма, чтобы перейти <strong>внутри этого же фрейма</strong> к документу <code>frame/care-detail.html</code> — демонстрация ссылки с target <code>_self</code>.</p>
+    <iframe src="frame/care.html" title="Локальная страница: уход за растениями во фрейме"></iframe>
+    <p>Если фрейм не отображается, <a href="frame/care.html" target="_blank" rel="noopener">откройте страницу в новой вкладке</a>.</p>
+  </section>
+
+  <section class="card">
+    <h2>6. Внешние учебные ресурсы</h2>
+    <ul>
+      <li><a href="https://www.rhs.org.uk/plants/types/houseplants" target="_blank" rel="noopener">Royal Horticultural Society — Houseplants</a> (английский)</li>
+      <li><a href="https://webref.ru/course/css-tutorial" target="_blank" rel="noopener">WebReference — учебник CSS</a> (русский)</li>
+      <li><a href="https://www.w3.org/WAI/WCAG21/quickref/" target="_blank" rel="noopener">W3C WCAG — краткий справочник по доступности</a> (английский)</li>
+    </ul>
+    <p>Вернуться на <a href="index.html">главную</a> или перейти <a href="about.html">об авторе</a>.</p>
+  </section>
+</main>
+
+<footer class="site">
+  <div class="wrap">
+    <p>Руководство по комнатным растениям · Итоговая работа по HTML · <a href="mailto:hello@homeplants.example" style="color:#f0c48a">hello@homeplants.example</a></p>
+    <p>Изображения и медиаматериалы созданы в рамках проекта и могут свободно использоваться в учебных целях.</p>
+  </div>
+</footer>
+
+</body>
+</html>
