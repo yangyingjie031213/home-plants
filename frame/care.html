@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Уход за растениями (главная фрейма)</title>
+  <link rel="stylesheet" href="../style.css">
+</head>
+<body style="background:#fff">
+
+<header class="site" style="padding:14px 0">
+  <div class="wrap"><p class="brand">☕ Уход за растениями · Главная фрейма</p></div>
+</header>
+<nav class="site" aria-label="Навигация внутри фрейма">
+  <div class="wrap"><ul>
+    <li><a href="care.html" aria-current="page">Уход</a></li>
+    <li><a href="care-detail.html">Подробности полива</a></li>
+  </ul></div>
+</nav>
+
+<main class="wrap" style="max-width:100%;padding:18px">
+  <article class="card" style="margin:0;box-shadow:none">
+    <h1 style="margin-top:0;font-size:1.6rem">Уход за растениями</h1>
+    <p>Это <strong>отдельная локальная HTML-страница</strong>, загруженная во фрейме <code>iframe</code> на странице <code>materials.html</code>.</p>
+    <p>Следующая ссылка имеет target <code>_self</code> — по ней переход совершается <strong>внутри текущего фрейма</strong> ко второму локальному документу:</p>
+    <p><a href="care-detail.html">→ Открыть «Подробности полива» (внутри фрейма)</a></p>
+    <p><a href="care-detail.html" target="_blank" rel="noopener">→ Открыть в новой вкладке</a></p>
+    <aside class="side" style="margin-bottom:0">Совет: внутри iframe ссылки по умолчанию открываются в самом фрейме; <code>target="_blank"</code> открывает новое окно.</aside>
+  </article>
+</main>
+
+<footer class="site" style="padding:10px 0">
+  <div class="wrap"><p>Страница внутри фрейма · Руководство по комнатным растениям</p></div>
+</footer>
+
+</body>
+</html>
