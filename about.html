@@ -1,0 +1,120 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Об авторе — Руководство по комнатным растениям</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header class="site">
+  <div class="wrap">
+    <p class="brand">☕ Моё руководство по увлечению · Страница 3</p>
+    <h1>Об авторе и источниках</h1>
+    <p class="tag">Контактная карточка, микроформаты, рецепт и microdata</p>
+  </div>
+</header>
+
+<nav class="site" aria-label="Главная навигация">
+  <div class="wrap">
+    <ul>
+      <li><a href="index.html">Главная</a></li>
+      <li><a href="materials.html">Материалы и уход</a></li>
+      <li><a href="about.html" aria-current="page">Об авторе</a></li>
+      <li><a href="notes.html">Учебные заметки</a></li>
+      <li><a href="mailto:hello@homeplants.example">Связаться</a></li>
+    </ul>
+  </div>
+</nav>
+
+<main class="wrap">
+  <article class="card">
+    <h2>1. Информация об авторе (микроформат hCard)</h2>
+    <p>Ниже — контактная карточка, размеченная микроформатом <strong>hCard</strong>. Стандартные имена классов (<code>vcard</code>, <code>fn</code>, <code>email</code>) позволяют машинам распознавать контактную информацию.</p>
+
+    <div class="vcard">
+      <p><span class="fn">Анна Соколова</span> <span class="badge">vcard</span><br>
+      <span class="nickname">Друзья зовут меня «Аня-Садовник»</span></p>
+      <p><span class="org">Клуб комнатного садоводства</span><br>
+      <span class="title">любитель-растениевод / автор сайта</span></p>
+      <p class="adr">
+        <span class="locality">Санкт-Петербург</span>, <span class="country-name">Россия</span>
+      </p>
+      <p>Электронная почта: <a class="email" href="mailto:hello@homeplants.example">hello@homeplants.example</a></p>
+      <p>Сайт: <a class="url" href="https://example.com/anna-sokolova" rel="noopener">example.com/anna-sokolova</a></p>
+      <p>Телефон: <span class="tel">+7-000-000-00-00 (демонстрационный номер)</span></p>
+    </div>
+
+    <aside class="side">
+      <strong>Примечание:</strong> Почта и телефон приведены только для учебной демонстрации, пожалуйста, не звоните по ним.
+    </aside>
+  </article>
+
+  <article class="card">
+    <h2>2. Пример микроформата hRecipe</h2>
+    <p>Рецепт «Домашний грунт для суккулентов», размеченный с помощью <strong>hRecipe</strong>. Классы <code>fn</code> (название), <code>ingredient</code> (ингредиенты), <code>instructions</code> (шаги) — часть спецификации hRecipe.</p>
+
+    <div class="hrecipe">
+      <h3><span class="fn">Домашний грунт для суккулентов</span> <span class="badge">hRecipe</span></h3>
+      <p><strong>Ингредиенты (<span class="ingredient">ingredient</span>):</strong></p>
+      <ul>
+        <li class="ingredient">2 части садовой земли</li>
+        <li class="ingredient">1 часть крупного песка</li>
+        <li class="ingredient">1 часть перлита</li>
+      </ul>
+      <p><strong>Шаги (<span class="instructions">instructions</span>):</strong></p>
+      <ol class="instructions">
+        <li>Просейте землю и удалите крупные комки и сорняки.</li>
+        <li>Смешайте все ингредиенты до однородной массы.</li>
+        <li>Заполните горшок на две трети и аккуратно посадите растение.</li>
+      </ol>
+      <p class="duration">Время подготовки: <span class="value">10</span> <span class="unit">минут</span></p>
+      <p class="yield">Количество: <span class="value">1</span> <span class="unit">горшок</span></p>
+      <p class="tag">Теги: <span class="tag">грунт</span>, <span class="tag">суккуленты</span>, <span class="tag">для новичков</span></p>
+    </div>
+  </article>
+
+  <section class="card">
+    <h2>3. Пример HTML-микроданных (microdata)</h2>
+    <p>Помимо микроформатов, опишем объект средствами HTML5 <strong>microdata</strong>. Атрибут <code>itemscope</code> объявляет объект, <code>itemtype</code> задаёт тип из Schema.org, а <code>itemprop</code> размечает свойства. Здесь описан уход за монстерой как объект <code>Product</code>.</p>
+
+    <div itemscope itemtype="https://schema.org/Product">
+      <h3 itemprop="name">Монстера деликатесная</h3>
+      <p>Бренд: <span itemprop="brand">Домашний сад</span></p>
+      <p>Описание: <span itemprop="description">Комнатное растение с крупными резными листьями, подходит для оформления интерьера.</span></p>
+      <p>Категория: <span itemprop="category">Комнатные растения</span></p>
+      <p>Артикул: <span itemprop="sku">MON-001</span></p>
+      <p>Материал: <span itemprop="material">живое растение в керамическом горшке</span></p>
+    </div>
+
+    <p>Проверка: страницу можно отправить в <a href="https://validator.w3.org/" target="_blank" rel="noopener">W3C HTML validator</a> и <a href="https://search.google.com/test/rich-results" target="_blank" rel="noopener">Google Rich Results Test</a> (результаты — в README).</p>
+  </section>
+
+  <section class="card">
+    <h2>4. Источники материалов и лицензии</h2>
+    <dl>
+      <dt>Изображения</dt>
+      <dd>Реальные фотографии комнатных растений с Pexels (бесплатная лицензия): ID 3076899, 14245929, 9885919, 7871457. График ухода создан сценарием Python (Pillow).</dd>
+      <dt>Аудио</dt>
+      <dd>Таймер, синтезированный на Python (NumPy), оригинальный.</dd>
+      <dt>Видео</dt>
+      <dd>Собрано из изображений сайта через FFmpeg, оригинальное.</dd>
+      <dt>Видео YouTube</dt>
+      <dd>Публичный ролик об уходе за растениями, используется только в учебных целях; авторские права принадлежат автору.</dd>
+      <dt>Шрифты</dt>
+      <dd>Системные шрифты, не поставляются с проектом.</dd>
+    </dl>
+    <p>Подробности — в <a href="notes.html">учебных заметках</a>, вернуться на <a href="index.html">главную</a>.</p>
+  </section>
+</main>
+
+<footer class="site">
+  <div class="wrap">
+    <p>Руководство по комнатным растениям · Итоговая работа по HTML · <a href="mailto:hello@homeplants.example" style="color:#f0c48a">hello@homeplants.example</a></p>
+    <p>Изображения и медиаматериалы созданы в рамках проекта и могут свободно использоваться в учебных целях.</p>
+  </div>
+</footer>
+
+</body>
+</html>
