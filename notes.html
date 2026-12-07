@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Учебные заметки: редкие элементы HTML — Руководство по комнатным растениям</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header class="site">
+  <div class="wrap">
+    <p class="brand">☕ Моё руководство по увлечению · Дополнительная страница</p>
+    <h1>Учебные заметки: редкие элементы HTML</h1>
+    <p class="tag">Элементы, которые не подходят к теме основного текста, собраны здесь</p>
+  </div>
+</header>
+
+<nav class="site" aria-label="Главная навигация">
+  <div class="wrap">
+    <ul>
+      <li><a href="index.html">Главная</a></li>
+      <li><a href="materials.html">Материалы и уход</a></li>
+      <li><a href="about.html">Об авторе</a></li>
+      <li><a href="notes.html" aria-current="page">Учебные заметки</a></li>
+      <li><a href="mailto:hello@homeplants.example">Связаться</a></li>
+    </ul>
+  </div>
+</nav>
+
+<main class="wrap">
+  <article class="card">
+    <h2>Зачем нужна эта страница</h2>
+    <p>В задании встречаются элементы, слабо связанные с темой «растения», например ruby-аннотации. Размещать их в основном тексте неудобно, поэтому, как рекомендовано в задании, они собраны в <strong>отдельных учебных заметках</strong>. Страница построена по полной структуре документа и семантическим правилам.</p>
+    <nav class="toc" aria-label="Оглавление страницы">
+      <strong>Оглавление:</strong>
+      <ol>
+        <li><a href="#ruby">Ruby-аннотации</a></li>
+        <li><a href="#supsub">Верхний и нижний индексы</a></li>
+        <li><a href="#others">Другие семантические элементы</a></li>
+      </ol>
+    </nav>
+  </article>
+
+  <section class="card" id="ruby">
+    <h2>1. Ruby-аннотации</h2>
+    <p>Элемент <code>ruby</code> предназначен для аннотации чтения над восточноазиатскими иероглифами; <code>rt</code> задаёт текст аннотации, а <code>rp</code> содержит скобки для браузеров без поддержки ruby.</p>
+
+    <h3>Китайская транскрипция</h3>
+    <p>Слово «растение» по-китайски: <ruby>植物<rt>zhí wù</rt><rp>(zhí wù)</rp></ruby>, «цветок» — <ruby>花<rt>huā</rt><rp>(huā)</rp></ruby>.</p>
+
+    <h3>Японская аннотация</h3>
+    <p>Растение по-японски: <ruby>植物<rt>しょくぶつ</rt><rp>(</rp><rp>しょくぶつ</rp><rp>)</rp></ruby>.</p>
+
+    <pre>&lt;ruby&gt;植物&lt;rt&gt;zhí wù&lt;/rt&gt;&lt;rp&gt;(zhí wù)&lt;/rp&gt;&lt;/ruby&gt;</pre>
+    <aside class="side"><strong>Применение:</strong> встречается в учебниках, словарях и на сайтах, где нужно указать чтение иероглифов.</aside>
+  </section>
+
+  <section class="card" id="supsub">
+    <h2>2. Верхний и нижний индексы</h2>
+    <p>Верхний индекс задаётся элементом <code>sup</code>, нижний — <code>sub</code>. Примеры:</p>
+    <ul>
+      <li>Площадь комнаты: 12 м<sup>2</sup> (квадратных метров)</li>
+      <li>Химия: H<sub>2</sub>O (вода), CO<sub>2</sub> (углекислый газ)</li>
+      <li>Математика: x<sup>2</sup> + y<sup>2</sup> = z<sup>2</sup></li>
+      <li>Порядок величин: 10<sup>6</sup> семян</li>
+    </ul>
+    <p>Индексы передают <strong>смысл</strong>, а не только внешний вид, поэтому используйте их по назначению.</p>
+  </section>
+
+  <section class="card" id="others">
+    <h2>3. Другие семантические элементы</h2>
+    <dl>
+      <dt><code>abbr</code> сокращение</dt>
+      <dd><abbr title="Royal Horticultural Society">RHS</abbr> — Королевское садоводческое общество.</dd>
+      <dt><code>q</code> короткая цитата</dt>
+      <dd>Как говорится: <q>Лучше один раз полить вовремя, чем дважды спасать растение.</q></dd>
+      <dt><code>mark</code> выделение</dt>
+      <dd>Ключевое слово: <mark>дренаж</mark> защищает корни от застоя воды.</dd>
+      <dt><code>del</code> / <code>ins</code> правки</dt>
+      <dd>Поливали <del>каждый день</del>, <ins>теперь раз в неделю</ins>.</dd>
+      <dt><code>time</code> время</dt>
+      <dd>Работа сдана <time datetime="2026-12-07">7 декабря 2026 года</time>.</dd>
+      <dt><code>wbr</code> место разрыва</dt>
+      <dd>Длинный адрес: https://yangyingjie031213.github.io/home<wbr>plants/<wbr>index.html</dd>
+    </dl>
+    <p>Вернуться на <a href="index.html">главную</a> или перейти к <a href="materials.html">материалам и уходу</a>.</p>
+  </section>
+</main>
+
+<footer class="site">
+  <div class="wrap">
+    <p>Руководство по комнатным растениям · Итоговая работа по HTML · <a href="mailto:hello@homeplants.example" style="color:#f0c48a">hello@homeplants.example</a></p>
+    <p>Изображения и медиаматериалы созданы в рамках проекта и могут свободно использоваться в учебных целях.</p>
+  </div>
+</footer>
+
+</body>
+</html>
